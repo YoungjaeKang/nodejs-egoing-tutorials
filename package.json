@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/YoungjaeKang/nodejs-egoing-tutorials#readme",
   "dependencies": {
-    "sanitize-html": "^2.3.3"
+    "sanitize-html": "^2.12.1"
   }
 }
